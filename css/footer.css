@@ -1,0 +1,55 @@
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+.keybord-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin: 7px 0px;
+}
+.keybord-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 43px;
+  height: 58px;
+  background-color: rgb(206, 205, 205);
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.keybord-enterblock {
+  width: 65.41px;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(206, 205, 205);
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.keybord-xblock {
+  width: 65.41px;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(206, 205, 205);
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.keybord-xblock img {
+  width: 20px;
+  height: 20px;
+}
