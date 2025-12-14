@@ -21,14 +21,3 @@ main {
   width: 60px;
   height: 60px;
 }
-
-.keybord-block {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 43px;
-  height: 58px;
-  background-color: rgb(206, 205, 205);
-  border-radius: 5px;
-  font-weight: bold;
-}
